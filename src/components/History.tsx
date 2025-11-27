@@ -5,10 +5,10 @@ const History = () => {
     <section id="tarihce" className="py-16 sm:py-20 bg-stone-50">
       <div className="max-w-[1000px] mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-center mb-4">
-          <BookOpen className="text-primary-700 mr-3" size={36} />
+          <BookOpen className="text-[#1B3400] mr-3" size={36} />
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Tarihçe</h2>
         </div>
-        <div className="w-20 h-1 bg-primary-400 mx-auto mb-8 sm:mb-12"></div>
+        <div className="w-20 h-1 bg-[#1B3400] mx-auto mb-8 sm:mb-12"></div>
 
         <div className="bg-white rounded-xl shadow-md p-6 sm:p-8 md:p-10">
           <p className="text-gray-700 leading-relaxed text-base sm:text-lg mb-6">
@@ -19,7 +19,7 @@ const History = () => {
             yeniden kalabalıklaşmaya devam etmiştir.
           </p>
 
-          <div className="bg-primary-50 border-l-4 border-primary-400 p-4 sm:p-6 rounded-r-lg">
+          <div className="bg-gray-50 border-l-4 border-[#1B3400] p-4 sm:p-6 rounded-r-lg">
             <p className="text-gray-700 text-sm sm:text-base italic">
               Bu bölüm, köyümüzün gerçek tarihî bilgileri ve büyüklerimizin anlattığı hatıralarla zamanla
               güncellenecektir.

@@ -12,10 +12,10 @@ const Location = () => {
     <section id="ulasim" className="py-16 sm:py-20 bg-white">
       <div className="max-w-[1000px] mx-auto px-4 sm:px-6">
         <div className="flex items-center justify-center mb-4">
-          <MapPin className="text-primary-700 mr-3" size={36} />
+          <MapPin className="text-[#1B3400] mr-3" size={36} />
           <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Ulaşım ve Konum</h2>
         </div>
-        <div className="w-20 h-1 bg-primary-400 mx-auto mb-8 sm:mb-12"></div>
+        <div className="w-20 h-1 bg-[#1B3400] mx-auto mb-8 sm:mb-12"></div>
 
         <div className="bg-stone-50 rounded-xl shadow-md p-6 sm:p-8 md:p-10">
           <p className="text-gray-700 leading-relaxed mb-8 text-base sm:text-lg">
@@ -27,10 +27,10 @@ const Location = () => {
             {locationInfo.map((info, index) => (
               <div
                 key={index}
-                className="bg-white rounded-lg p-4 sm:p-5 border border-primary-100 hover:border-primary-300 transition-colors"
+                className="bg-white rounded-lg p-4 sm:p-5 border border-gray-200 hover:border-[#1B3400] transition-colors"
               >
                 <div className="flex items-start">
-                  <Navigation className="text-primary-700 mr-3 mt-1 flex-shrink-0" size={20} />
+                  <Navigation className="text-[#1B3400] mr-3 mt-1 flex-shrink-0" size={20} />
                   <div>
                     <h3 className="font-semibold text-gray-900 mb-1">{info.label}</h3>
                     <p className="text-gray-700 text-sm sm:text-base">{info.value}</p>
@@ -40,7 +40,7 @@ const Location = () => {
             ))}
           </div>
 
-          <div className="bg-primary-50 border-l-4 border-primary-400 p-4 sm:p-6 rounded-r-lg">
+          <div className="bg-gray-50 border-l-4 border-[#1B3400] p-4 sm:p-6 rounded-r-lg">
             <h3 className="font-semibold text-gray-900 mb-4 text-base sm:text-lg">Harita Konumu</h3>
             <div className="relative w-full overflow-hidden rounded-lg" style={{ paddingBottom: '75%' }}>
               <iframe

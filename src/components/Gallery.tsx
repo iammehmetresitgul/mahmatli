@@ -129,10 +129,10 @@ const galleryItems = [
       <section id="galeri" className="py-16 sm:py-20 bg-stone-50">
         <div className="max-w-[1000px] mx-auto px-4 sm:px-6">
           <div className="flex items-center justify-center mb-4">
-            <Image className="text-primary-700 mr-3" size={36} />
+            <Image className="text-[#1B3400] mr-3" size={36} />
             <h2 className="text-3xl sm:text-4xl font-bold text-gray-900">Fotoğraf Galerisi</h2>
           </div>
-          <div className="w-20 h-1 bg-primary-400 mx-auto mb-4"></div>
+          <div className="w-20 h-1 bg-[#1B3400] mx-auto mb-4"></div>
 
           <p className="text-center text-gray-700 mb-10 sm:mb-12 max-w-2xl mx-auto text-base sm:text-lg">
             Köyümüzün manzaraları, yaylalar, kış ve yaz fotoğrafları, düğünler ve bayramlardan kareler burada
@@ -156,7 +156,7 @@ const galleryItems = [
                   />
                   {loadingImages[item.id] !== false && (
                     <div className="absolute inset-0 bg-gray-200/80 flex items-center justify-center">
-                      <Loader className="text-primary-700 animate-spin" size={40} />
+                      <Loader className="text-[#1B3400] animate-spin" size={40} />
                     </div>
                   )}
                   <div className="absolute inset-0 bg-black/0 group-hover:bg-black/20 transition-colors flex items-center justify-center">

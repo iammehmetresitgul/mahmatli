@@ -64,7 +64,7 @@ const Navbar = () => {
                   e.preventDefault();
                   scrollToSection(item.href);
                 }}
-                className="px-3 py-2 text-sm text-gray-700 hover:text-primary-900 hover:bg-primary-100 rounded-md transition-colors duration-200"
+                className="px-3 py-2 text-sm text-gray-700 hover:text-[#1B3400] hover:bg-gray-100 rounded-md transition-colors duration-200"
               >
                 {item.label}
               </a>
@@ -73,7 +73,7 @@ const Navbar = () => {
 
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden p-2 text-gray-700 hover:text-primary-900 transition-colors"
+            className="md:hidden p-2 text-gray-700 hover:text-[#1B3400] transition-colors"
           >
             {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
           </button>
@@ -91,7 +91,7 @@ const Navbar = () => {
                   e.preventDefault();
                   scrollToSection(item.href);
                 }}
-                className="block px-3 py-2 text-gray-700 hover:text-primary-900 hover:bg-primary-100 rounded-md transition-colors duration-200"
+                className="block px-3 py-2 text-gray-700 hover:text-[#1B3400] hover:bg-gray-100 rounded-md transition-colors duration-200"
               >
                 {item.label}
               </a>

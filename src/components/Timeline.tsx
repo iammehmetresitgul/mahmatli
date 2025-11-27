@@ -65,10 +65,10 @@ const Timeline = () => {
           Geçmişten Bugüne
         </h2>
         <p className="text-center text-gray-600 mb-4">Mahmatlı'nın Zaman İçindeki Değişimi</p>
-        <div className="w-20 h-1 bg-primary-400 mx-auto mb-10 sm:mb-14"></div>
+        <div className="w-20 h-1 bg-[#1B3400] mx-auto mb-10 sm:mb-14"></div>
 
         <div className="relative">
-          <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-primary-100"></div>
+          <div className="hidden md:block absolute left-1/2 transform -translate-x-1/2 w-1 h-full bg-gray-200"></div>
 
           <div className="space-y-8 sm:space-y-12">
             {timelineData.map((item, index) => (
@@ -80,10 +80,10 @@ const Timeline = () => {
                 }`}
               >
                 <div className={`w-full md:w-5/12 ${index % 2 === 0 ? 'md:text-right md:pr-8' : 'md:text-left md:pl-8'}`}>
-                  <div className="bg-primary-50 rounded-lg p-5 sm:p-6 shadow-md hover:shadow-lg transition-shadow">
+                  <div className="bg-gray-50 rounded-lg p-5 sm:p-6 shadow-md hover:shadow-lg transition-shadow">
                     <div className="flex items-center mb-3 md:justify-end">
-                      <Calendar className="text-primary-700 mr-2" size={20} />
-                      <h3 className="text-xl font-bold text-primary-700">{item.period}</h3>
+                      <Calendar className="text-[#1B3400] mr-2" size={20} />
+                      <h3 className="text-xl font-bold text-[#1B3400]">{item.period}</h3>
                     </div>
                     <p className="text-gray-700 text-sm sm:text-base leading-relaxed">{item.description}</p>
                   </div>
@@ -92,8 +92,8 @@ const Timeline = () => {
                 <div
                   className={`hidden md:flex absolute left-1/2 transform -translate-x-1/2 w-4 h-4 rounded-full border-4 border-white shadow-md z-10 transition-all duration-300 ${
                     activeIndex === index
-                      ? 'bg-primary-400 scale-125'
-                      : 'bg-primary-200 scale-100'
+                      ? 'bg-[#1B3400] scale-125'
+                      : 'bg-gray-300 scale-100'
                   }`}
                 ></div>
 

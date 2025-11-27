@@ -25,7 +25,7 @@ const About = () => {
         <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 text-center mb-4">
           Köyümüz Hakkında
         </h2>
-        <div className="w-20 h-1 bg-primary-400 mx-auto mb-8 sm:mb-12"></div>
+        <div className="w-20 h-1 bg-[#1B3400] mx-auto mb-8 sm:mb-12"></div>
 
         <div className="grid md:grid-cols-3 gap-6 mb-10 sm:mb-12">
           {features.map((feature, index) => {
@@ -33,9 +33,9 @@ const About = () => {
             return (
               <div
                 key={index}
-                className="flex flex-col items-center text-center p-6 bg-primary-50 rounded-lg hover:shadow-md transition-shadow"
+                className="flex flex-col items-center text-center p-6 bg-gray-50 rounded-lg hover:shadow-md transition-shadow"
               >
-                <div className="w-14 h-14 bg-primary-400 rounded-full flex items-center justify-center mb-4">
+                <div className="w-14 h-14 bg-[#1B3400] rounded-full flex items-center justify-center mb-4">
                   <Icon className="text-white" size={28} />
                 </div>
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">{feature.title}</h3>

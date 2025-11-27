@@ -19,7 +19,7 @@ const Hero = () => {
       <div className="absolute inset-0 bg-black/40"></div>
 
       <div className="relative max-w-2xl mx-auto px-4 sm:px-6 text-center">
-        <div className="inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 bg-primary-400 rounded-full mb-6 sm:mb-8">
+        <div className="inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 bg-[#1B3400] rounded-full mb-6 sm:mb-8">
           <Mountain className="text-white" size={40} />
         </div>
 
@@ -27,7 +27,7 @@ const Hero = () => {
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 sm:mb-6" style={{ textShadow: '0 2px 6px rgba(0,0,0,0.7)' }}>
             Mahmatlı Köyü'ne
             <br />
-            <span className="text-primary-200">Hoş Geldiniz</span>
+            <span className="text-white">Hoş Geldiniz</span>
           </h1>
 
           <p className="text-base sm:text-lg md:text-xl text-white max-w-3xl mx-auto leading-relaxed" style={{ textShadow: '0 2px 6px rgba(0,0,0,0.7)' }}>
@@ -39,13 +39,13 @@ const Hero = () => {
         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center px-4">
           <button
             onClick={() => scrollToSection('#hakkinda')}
-            className="w-full sm:w-auto px-8 py-3 bg-primary-400 text-white rounded-lg font-medium hover:bg-primary-500 transition-colors shadow-lg hover:shadow-xl"
+            className="w-full sm:w-auto px-8 py-3 bg-[#1B3400] text-white rounded-lg font-medium hover:bg-[#0f1f00] transition-colors shadow-lg hover:shadow-xl"
           >
             Köy Hakkında
           </button>
           <button
             onClick={() => scrollToSection('#galeri')}
-            className="w-full sm:w-auto px-8 py-3 bg-white text-primary-700 border-2 border-primary-400 rounded-lg font-medium hover:bg-primary-50 transition-colors"
+            className="w-full sm:w-auto px-8 py-3 bg-white text-[#1B3400] border-2 border-[#1B3400] rounded-lg font-medium hover:bg-gray-50 transition-colors"
           >
             Galeriye Göz At
           </button>
@@ -57,7 +57,7 @@ const Hero = () => {
             className="inline-flex items-center justify-center w-12 h-12 rounded-full bg-white/60 hover:bg-white/80 transition-colors backdrop-blur-sm hover:shadow-lg animate-bounce"
             aria-label="Aşağıya kaydır"
           >
-            <ChevronDown className="text-primary-700" size={24} />
+            <ChevronDown className="text-[#1B3400]" size={24} />
           </button>
         </div>
       </div>
