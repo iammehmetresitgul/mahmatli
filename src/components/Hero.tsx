@@ -19,9 +19,6 @@ const Hero = () => {
       <div className="absolute inset-0 bg-black/40"></div>
 
       <div className="relative max-w-2xl mx-auto px-4 sm:px-6 text-center">
-        <div className="inline-flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 bg-[#1B3400] rounded-full mb-6 sm:mb-8">
-          <Mountain className="text-white" size={40} />
-        </div>
 
         <div className="bg-white/15 backdrop-blur-md rounded-xl p-8 sm:p-10 md:p-12 mb-8 sm:mb-10">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold text-white mb-4 sm:mb-6" style={{ textShadow: '0 2px 6px rgba(0,0,0,0.7)' }}>
